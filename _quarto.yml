@@ -33,7 +33,7 @@ website:
       - href: index.qmd#experience
         text: Experience
       - href: photography.qmd
-        text: Photography
+        text: Cool Places
       - icon: github
         href: https://github.com/jacksoncoldiron
         aria-label: GitHub

@@ -1,5 +1,5 @@
 ---
-pagetitle: "Photography · Jackson Coldiron"
+pagetitle: "Cool Places · Jackson Coldiron"
 description: "Landscapes, field sites, and travels, mapped."
 page-layout: full
 toc: false
@@ -25,7 +25,7 @@ include-in-header:
 
   <div class="pm-panel">
     <div class="eyebrow">Field notes</div>
-    <h1 class="pm-title">Photography</h1>
+    <h1 class="pm-title">Cool Places</h1>
     <p class="pm-intro">Landscapes, field sites, and places that shaped how I see land and water.
       Click a circle to open the gallery.</p>
     <div class="pm-legend">
