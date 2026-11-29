@@ -51,6 +51,15 @@ When Jackson says "sync the website copy doc":
 4. Re-render, check the pages visually, and regenerate the doc if the structure changed.
 The doc does **not** update the site automatically. The brand guide page (`brand.qmd`) is code, so feedback goes in the doc, not there.
 
+## Changelog: Nov 29, 2026: portfolio link removed, "Cool Places" rename
+- **Groundwater Accounting portfolio is no longer linked** (Jackson's request). Removed the "Interactive portfolio site" link
+  from the `#groundwater` Research entry and dropped the "Accounting for Groundwater…" item from "Reports & interactive products"
+  (only the Salinas plan remains there). The portfolio site itself is still online at its own URL. Don't re-add links to it.
+- **Photography page renamed "Cool Places"** in the navbar (`_quarto.yml`), the page heading, and the `pagetitle` in `photography.qmd`.
+  The URL stays `/photography.html` so old links keep working. The brand guide's "Photography" eyebrow (photo-style section) was left as is.
+- Both changes are published (commits `c08e3eb`, `a6e5b15`). `content/Website_Copy.docx` still lists the portfolio link and card,
+  so remove them at the next copy-doc sync.
+
 ## Changelog: Oct 18, 2026 (later): page split and centering
 - **Research** page is now a flat, prioritized list: EDF Groundwater Accounting → SPARCLE multifunctional landscapes →
   irrigation & drought (SIF) → Zambia smallholder mapping → Redshanks / fuel reduction. Anchors: `#groundwater`,
