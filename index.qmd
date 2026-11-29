@@ -128,7 +128,6 @@ include-after-body:
     subbasins, coding 690+ quote-verified findings on stream depletion, multi-benefit land repurposing, and
     community equity that inform best-practice recommendations to DWR.</p>
     <div class="tags"><span class="tag water">SGMA</span><span class="tag water">Groundwater</span><span class="tag">Policy analysis</span><span class="tag">Python</span></div>
-    <div class="links"><a href="https://jacksoncoldiron.github.io/groundwater-accounting-portfolio/"><i class="bi bi-window"></i> Interactive portfolio site</a></div>
   </div>
 </div>
 
@@ -338,9 +337,6 @@ include-after-body:
 
 <h3 style="font-size:1.1rem;margin-top:1.6rem">Reports &amp; interactive products</h3>
 <ul class="pubs">
-  <li><strong>Accounting for Groundwater: from measurement to management under SGMA</strong> (2026). Interactive
-    portfolio site adapted from a landscape analysis for California DWR's Groundwater Accounting project.
-    <a href="https://jacksoncoldiron.github.io/groundwater-accounting-portfolio/">View site</a></li>
   <li><strong>Salinas River Watershed Sustainable Water Management Plan</strong> (2025). Bren School.
     <a href="media/salinas_watershed_plan.pdf">PDF</a></li>
 </ul>
