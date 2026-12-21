@@ -1,0 +1,19 @@
+---
+title: "Experience"
+pagetitle: "Experience · Jackson Coldiron"
+description: "Where I've worked and studied, and the skills I use."
+page-layout: full
+toc: false
+---
+
+::: {.column-screen}
+```{=html}
+<div class="wrap tiles-page">
+```
+
+{{< include _experience.qmd >}}
+
+```{=html}
+</div>
+```
+:::

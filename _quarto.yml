@@ -32,7 +32,7 @@ website:
         text: Research
       - href: projects.qmd
         text: Projects
-      - href: index.qmd#experience
+      - href: experience.qmd
         text: Experience
       - href: personal.qmd
         text: Personal
@@ -62,5 +62,4 @@ format:
     smooth-scroll: true
     lightbox: true
     link-external-newwindow: true
-    title-block-banner: assets/waves-banner.svg
-    title-block-banner-color: "#1E2A3A"
+    title-block-banner: true   # plain tinted band, styled in styles.scss

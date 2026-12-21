@@ -101,16 +101,9 @@ a:hover { color: var(--jc-slate); }
 
 /* ---------- Page title banners (non-home pages) ---------- */
 .quarto-title-banner {
-  background:
-    url("/assets/waves-banner.svg") center 40% / cover no-repeat,
-    radial-gradient(ellipse 50% 120% at 8% 30%, rgba(206, 181, 200, 0.28), transparent 70%),
-    radial-gradient(ellipse 50% 120% at 92% 70%, rgba(168, 213, 207, 0.26), transparent 70%),
-    var(--jc-mist) !important;
-  background-size: cover;
-  background-position: center 40%;
-  padding: 3.8rem 0 3.2rem;
-  margin-bottom: 2.25rem;
-  border-bottom: 1px solid var(--jc-line);
+  background: var(--jc-haze) !important;   /* plain tint, no artwork, so the title is easy to read */
+  padding: 2.1rem 0 1.7rem;
+  margin-bottom: 0;
 }
 .quarto-title-banner > .quarto-title,
 .quarto-title-banner > div {
@@ -129,9 +122,9 @@ a:hover { color: var(--jc-slate); }
 }
 .quarto-title-banner .description,
 .quarto-title-banner .subtitle {
-  font-size: 1.08rem;
-  color: var(--jc-slate);
-  max-width: 44rem;
+  font-size: 1.15rem;
+  color: var(--jc-ink);
+  max-width: none;
   opacity: 1;
 }
 
@@ -578,7 +571,8 @@ html { scroll-padding-top: 80px; }
 }
 
 /* ---------- Research & Projects pages: square photo tiles ---------- */
-.tiles-page { padding-bottom: 2.5rem; }
+.tiles-page { padding-bottom: 2.5rem; margin-top: -0.9rem; }
+.tiles-page > .about-grid { margin-top: 0; }
 .tile-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4rem 1.75rem; align-items: start; }
 .tile { min-width: 0; scroll-margin-top: 90px; }
 .tile-img { display: block; border-radius: 1.25rem; overflow: hidden; box-shadow: var(--jc-shadow); aspect-ratio: 1; }

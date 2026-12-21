@@ -19,6 +19,7 @@ as thin flowing contour lines. *The Carbon Wave* cover and the Dune covers are m
 | Wave artwork | `scripts/make_waves.py` → `assets/waves-{hero,banner,lines}.svg` (line-only "flow" art; `waves-bands.svg` is the old filled version, unused) |
 | **Website copy (editable)** | **`content/Website_Copy.docx`**: all site text by page and section, for Jackson to edit in Word |
 | Research / Projects pages | `research.qmd`, `projects.qmd`: square photo tiles (`.tile`, images in `media/projects/*.webp`) with a click-to-open Description |
+| Experience | `_experience.qmd` (roles, education, skills) is included by both `index.qmd` (`#experience`) and `experience.qmd`: edit it once |
 | Personal page | `personal.qmd` + `assets/personal.{js,css}`: tabs `#cool-places` (map), `#photography` (camera roll, `#film`), `#backpacking` |
 | Photo map | Cool Places tab: `assets/photo-map.{js,css}` reading `data/places.json` |
 | Camera roll | `photos-inbox/photography/` and `photography/film/` → `build_photos.py --roll` → `media/photography/` + `data/photography.json` |
@@ -57,6 +58,8 @@ When Jackson says "sync the website copy doc":
 The doc does **not** update the site automatically. The brand guide page (`brand.qmd`) is code, so feedback goes in the doc, not there.
 
 ## Changelog: Dec 22, 2026: Research, Projects and Personal pages
+- **Experience has its own page** (`experience.html`) and stays on home too. `cv.html` redirects to it.
+- **Page banners** are a plain `--jc-haze` tint with ink text: no wave artwork (Jackson found it hard to read).
 - **Research and Projects are separate pages again**; home keeps small photo-tile overviews that link to `research.html#id` / `projects.html#id`.
   This supersedes the one-page structure below. Home also lost the tagline, numbers band ("Research at scale") and Toolkit.
 - **Banner** fills exactly one screen, so the fade ends before About. The photo was re-cropped taller to show more flowers.
@@ -66,7 +69,8 @@ The doc does **not** update the site automatically. The brand guide page (`brand
   (the CalTopo file), Santa Cruz Island was March 2026, the Caples-Greenstone hut itinerary, and the W trek west to east.
 - **CV:** `media/Coldiron_CV.pdf` is the newest PhD CV with the phone number removed. Replace the file to update it.
 - **Photo rule (Jackson):** any picture he didn't supply must be public domain, with a small credit under it (`.tile-credit`).
-  Currently: agrivoltaics = Emilio Roggero, CC0 (crops under panels; no grazing photos, SPARCLE does not cover grazing), center pivots = USGS, Amazon = NASA. Merced and Salinas photos come from his course reports
+  Currently: SPARCLE = sheep under solar panels, U.S. DOE (Jackson's pick after trying a vineyard and a Zanzibar farm), center pivots = USGS, Amazon = Neil Palmer/CIAT, CC BY-SA 2.0 (the one exception: not public
+  domain, credit is required; chosen to match the green river photo on the group project report). Merced and Salinas photos come from his course reports
   and are credited to the people named there; their license has not been confirmed.
 - Added the Staff Research Associate role (Jasechko Lab, from Sep 2026) to Experience.
 - The SGMA/biodiversity course project was dropped (nothing to link). `content/Website_Copy.docx` is now out of date; regenerate it before the next sync.

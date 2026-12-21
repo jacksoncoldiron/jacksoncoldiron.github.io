@@ -1,0 +1,39 @@
+```{=html}
+<!-- Shared by the home page (#experience) and experience.qmd: edit roles, education and skills here once -->
+  <div class="about-grid">
+    <div>
+      <ul class="roles">
+        <li><span class="when">2026 – now</span><div><strong>Staff Research Associate</strong><span>Jasechko Lab, Bren School, UCSB</span></div></li>
+        <li><span class="when">2026 – now</span><div><strong>Groundwater Policy Intern</strong><span>Environmental Defense Fund</span></div></li>
+        <li><span class="when">2025 – 26</span><div><strong>Arnhold Graduate Fellow</strong><span>Larsen Lab, UCSB &amp; Conservation International</span></div></li>
+        <li><span class="when">2024 – 26</span><div><strong>Graduate Research Assistant</strong><span>Water, Vegetation &amp; Society Lab, UCSB</span></div></li>
+        <li><span class="when">2025 – 26</span><div><strong>Data Manager, Master's Group Project</strong><span>Conservation International, Global IPLC Center</span></div></li>
+        <li><span class="when">2025</span><div><strong>Climate-Smart Agriculture Research Intern</strong><span>University of Zambia, Lusaka</span></div></li>
+        <li><span class="when">2024 – 25</span><div><strong>Conservation Intern</strong><span>Los Padres ForestWatch</span></div></li>
+        <li><span class="when">2025 – now</span><div><strong>Field Volunteer Researcher</strong><span>WAVES Lab · Dangermond Preserve (Coast Live Oak drought physiology)</span></div></li>
+        <li><span class="when">2024</span><div><strong>Kiwi Conservation Volunteer</strong><span>Whakatāne Kiwi Project, New Zealand</span></div></li>
+        <li><span class="when">2024</span><div><strong>Plant Specialist</strong><span>Broadway Terrace Nursery, Oakland</span></div></li>
+        <li><span class="when">2023</span><div><strong>Farmer (WWOOF)</strong><span>Colombia</span></div></li>
+        <li><span class="when">2021 – 23</span><div><strong>Environmental &amp; Social Impact Partnerships</strong><span>The Vita Coco Company, New York</span></div></li>
+        <li><span class="when">2022</span><div><strong>Climate Fellow · Science Communications Intern</strong><span>Climatebase · High Atlas Foundation</span></div></li>
+      </ul>
+      <h3 class="subhead">Education</h3>
+      <ul class="roles">
+        <li><span class="when">2026</span><div><strong>Master of Environmental Science &amp; Management</strong><span>Bren School, UC Santa Barbara · Water Resource Management · 4.00 GPA</span></div></li>
+        <li><span class="when">2021</span><div><strong>BBA, Finance &amp; Urban Land Economics</strong><span>University of Wisconsin–Madison · 3.67 GPA</span></div></li>
+      </ul>
+      <p style="margin-top:1.4rem">
+        <a class="btn-pill dark" href="media/Coldiron_CV.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-person"></i> Full CV (PDF)</a>
+      </p>
+    </div>
+    <div class="skill-grid" style="grid-template-columns:1fr">
+      <div><h4>Geospatial &amp; remote sensing</h4><p>Google Earth Engine · ArcGIS Pro (ModelBuilder, Spatial Analyst, arcpy) · QGIS · Sentinel-2, Landsat, ECOSTRESS, OpenET, NLDAS, OCO-2 SIF</p></div>
+      <div><h4>R &amp; Python</h4><p>sf · terra · stars · tmap · leaflet · shiny · tidyverse · prioritizr · geopandas · xarray · rasterio · scikit-learn</p></div>
+      <div><h4>Computing</h4><p>HPC / SLURM · Git &amp; GitHub · Quarto · reproducible pipelines</p></div>
+      <div><h4>Policy &amp; communication</h4><p>SGMA · NEPA/CEQA · water policy · content analysis · stakeholder engagement</p></div>
+      <div><h4>Leadership</h4><p>Bren-ES Fellows Mentor · Bren Seminar Committee · Graduate Mentor, The Wildlife Society · WAVES Lab team lead</p></div>
+      <div><h4>Certifications</h4><p>NASA ARSET (Animal Tracking &amp; Remote Sensing) · Data Science with Python · Data Analyst in R · ArcGIS Online</p></div>
+      <div><h4>Languages</h4><p>English (native) · Spanish (professional working proficiency)</p></div>
+    </div>
+  </div>
+```

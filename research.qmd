@@ -32,8 +32,8 @@ toc: false
   </article>
 
   <article class="tile" id="landscapes">
-    <div class="tile-img"><img src="media/projects/sparcle.webp" alt="Grapevines growing beneath raised solar panels" loading="lazy" width="900" height="900"></div>
-    <p class="tile-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dispositivi_monitoraggio_in_vigneto_agrovoltaico.jpeg" target="_blank" rel="noopener">Emilio Roggero</a>, CC0 public domain</p>
+    <div class="tile-img"><img src="media/projects/sparcle.webp" alt="Sheep grazing beneath solar panels" loading="lazy" width="900" height="900"></div>
+    <p class="tile-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sheep_living_under_La_Ola_Solar_Farm_on_Lanai_Hawaii.jpg" target="_blank" rel="noopener">Merrill Smith / U.S. Department of Energy</a>, public domain</p>
     <h2 class="tile-title">Agroforestry &amp; Agrivoltaic Suitability Across Sub-Saharan Africa (SPARCLE)</h2>
     <div class="tags"><span class="tag land">Agroforestry</span><span class="tag sand">Agrivoltaics</span><span class="tag">Multi-criteria analysis</span><span class="tag">R · terra</span><span class="tag">CHELSA</span></div>
     <details class="tile-more">
