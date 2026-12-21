@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-0f05cba98e93abd5bfacabf37e46c573.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d5a40b396fc04d434f0d13157ac170e2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-fc218f34e25430ac3823d6170e4cb6f2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-d5a40b396fc04d434f0d13157ac170e2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c6e237749608e64389da6d6e428d2df7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-e8a5d1cfe1488e2a7e559d03574713b8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c6e237749608e64389da6d6e428d2df7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -130,11 +130,11 @@ background-size: cover;
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html#research"> 
+    <a class="nav-link" href="./research.html"> 
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./index.html#projects"> 
+    <a class="nav-link" href="./projects.html"> 
 <span class="menu-text">Projects</span></a>
   </li>  
   <li class="nav-item">
@@ -142,8 +142,8 @@ background-size: cover;
 <span class="menu-text">Experience</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./photography.html"> 
-<span class="menu-text">Cool Places</span></a>
+    <a class="nav-link" href="./personal.html"> 
+<span class="menu-text">Personal</span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/jacksoncoldiron"> <i class="bi bi-github" role="img" aria-label="GitHub">
@@ -179,17 +179,14 @@ background-size: cover;
 
 
 <!--
-  HOME: the whole site in one scroll (Photography is its own page).
-  Sections, top to bottom, each with an id the navbar links to:
-    hero · #about · numbers · #research · #projects · #publications · #experience · #contact
-  Research entries: most important first. Move whole <div class="entry"> blocks to reorder.
-  Banner photo: set --hero-img in the <section class="photo-hero"> tag below.
+  HOME: hero · #about · #research (overview) · #projects (overview) · #publications · #experience · #contact
+  Full project descriptions live on research.qmd and projects.qmd; the tiles here link to them.
+  Banner photo: set --hero-img / --hero-pos in the <section class="photo-hero"> tag below.
 -->
 <div class="column-screen">
-<section class="photo-hero" style="--hero-img:url('/assets/hero-sierra-flowers.jpg'); --hero-pos:center top; --hero-sky:#92B8F0; --hero-name-gap:clamp(1rem, 4vh, 2.5rem);">
+<section class="photo-hero" style="--hero-img:url('/assets/hero-sierra-flowers.jpg'); --hero-pos:center 35%; --hero-sky:#92B8F0; --hero-name-gap:clamp(0rem, 1vh, .75rem);">
   <div class="photo-hero-inner">
     <div class="photo-hero-name" role="heading" aria-level="1">Jackson Coldiron</div>
-    <p class="photo-hero-tag">Environmental Scientist · Water · Land · Remote Sensing</p>
   </div>
   <a class="scroll-cue" href="#about" aria-label="Scroll to About"><i class="bi bi-chevron-down"></i></a>
 </section>
@@ -234,8 +231,6 @@ background-size: cover;
       <dd>MESM, UC Santa Barbara (2026)<br>BBA, University of Wisconsin–Madison (2021)</dd>
       <dt>Based in</dt>
       <dd>Santa Barbara, California</dd>
-      <dt>Toolkit</dt>
-      <dd>R · Python · Google Earth Engine · ArcGIS Pro · HPC/SLURM · Shiny · Quarto</dd>
       <dt>Languages</dt>
       <dd>English · Spanish (professional)</dd>
     </dl>
@@ -243,18 +238,6 @@ background-size: cover;
   </div>
 </section>
 
-
-<!-- BY THE NUMBERS -->
-<section class="band">
-  <div class="eyebrow">By the numbers</div>
-  <h2 class="section-title anchored" style="margin-bottom:.5rem">Research at scale</h2>
-  <div class="stats">
-    <div class="stat"><div class="stat-num">400 km²</div><div class="stat-label">of previously unrecorded smallholder irrigation identified in Zambia</div></div>
-    <div class="stat"><div class="stat-num">50M+</div><div class="stat-label">Sentinel-2 images pulled through an HPC pipeline across 188K locations</div></div>
-    <div class="stat"><div class="stat-num">434K</div><div class="stat-label">pixel-months analyzed to test irrigation as a drought buffer (2015–2024)</div></div>
-    <div class="stat"><div class="stat-num">690+</div><div class="stat-label">quote-verified groundwater findings coded from 20,000+ pages of plans</div></div>
-  </div>
-</section>
 
 
 <!-- RESEARCH -->
@@ -264,206 +247,30 @@ background-size: cover;
   <p class="theme-intro">My research asks how water, food, and land systems are changing and what managers can do about it.
   I combine satellite remote sensing, geospatial modeling, and policy analysis, and I work closely with the agencies, NGOs,
   and communities who use the results.</p>
-<div class="entry" id="groundwater">
-  <div class="entry-when">Jun 2026 – present</div>
-  <div>
-    <h3 class="anchored">Groundwater Accounting Landscape Analysis</h3>
-    <div class="role">Groundwater Policy Intern · Environmental Defense Fund · funded by California DWR</div>
-    <p>Leading a policy and literature landscape analysis to inform a statewide Groundwater Accounting Platform.
-    I synthesized 65 peer-reviewed papers and 65+ groundwater plans, rules, and reports (20,000+ pages) from six
-    subbasins, coding 690+ quote-verified findings on stream depletion, multi-benefit land repurposing, and
-    community equity that inform best-practice recommendations to DWR.</p>
-    <div class="tags"><span class="tag water">SGMA</span><span class="tag water">Groundwater</span><span class="tag">Policy analysis</span><span class="tag">Python</span></div>
+  <div class="mini-grid n5">
+    <a class="mini" href="research.html#groundwater"><img src="media/projects/groundwater.webp" alt="" loading="lazy"><span>Groundwater accounting</span></a>
+    <a class="mini" href="research.html#landscapes"><img src="media/projects/sparcle.webp" alt="" loading="lazy"><span>Agroforestry &amp; agrivoltaics in Africa</span></a>
+    <a class="mini" href="research.html#irrigation"><img src="media/projects/irrigation.webp" alt="" loading="lazy"><span>Irrigation &amp; drought</span></a>
+    <a class="mini" href="research.html#zambia"><img src="media/projects/zambia-team.webp" alt="" loading="lazy"><span>Smallholder irrigation in Zambia</span></a>
+    <a class="mini" href="research.html#redshanks"><img src="media/projects/los-padres.webp" alt="" loading="lazy"><span>Fuel reduction &amp; Redshanks habitat</span></a>
   </div>
-</div>
-
-<div class="entry" id="landscapes">
-  <div class="entry-when">Oct 2025 – Sep 2026</div>
-  <div>
-    <h3 class="anchored">Agroforestry &amp; Agrivoltaic Suitability Across Sub-Saharan Africa (SPARCLE)</h3>
-    <div class="role">Arnhold Graduate Fellow · Larsen Lab (UCSB) &amp; Conservation International</div>
-    <p>Built continental-scale R geospatial pipelines that harmonize 10+ climate, soil, land-cover, and
-    socioeconomic layers at 1 km to map suitability for agroforestry and agrivoltaic systems under current
-    conditions and two climate scenarios (SSP1-2.6, SSP3-7.0). Quantified crop-yield co-benefits under shading and
-    electricity-generation potential. Led a submission-ready manuscript for <em>Environmental Research Letters</em>
-    with faculty advisors and Conservation International.</p>
-    <div class="tags"><span class="tag land">Agroforestry</span><span class="tag sand">Agrivoltaics</span><span class="tag">Multi-criteria analysis</span><span class="tag">R · terra</span><span class="tag">CHELSA</span></div>
-    <div class="links"><span class="muted"><i class="bi bi-lock"></i> Repository private until publication</span></div>
-  </div>
-</div>
-
-<div class="entry" id="irrigation">
-  <div class="entry-when">Aug 2025 – present</div>
-  <div>
-    <h3 class="anchored">Does Irrigation Buffer Crops Against Drought?</h3>
-    <div class="role">Independent research · UCSB Geography · advisor: Zoe Pierrat</div>
-    <p>Isolating the human contribution to evapotranspiration by comparing OpenET satellite-derived ET with NLDAS
-    modeled ET across Western U.S. croplands, to estimate consumptive water use and aquifer drawdown. Using
-    solar-induced chlorophyll fluorescence (SIF) across 434,000+ pixel-months (2015–2024), I find that irrigation
-    buffers crop photosynthesis under moderate drought, with 83.7% of irrigated pixels showing a positive
-    buffering signal, but loses effectiveness under severe drought.</p>
-    <div class="tags"><span class="tag water">Evapotranspiration</span><span class="tag">SIF</span><span class="tag">OpenET</span><span class="tag">Python · xarray</span></div>
-    <div class="links"><a href="https://github.com/jacksoncoldiron/SIF-Analysis"><i class="bi bi-github"></i> SIF analysis code</a></div>
-  </div>
-</div>
-
-<div class="entry" id="zambia">
-  <div class="entry-when">Nov 2024 – Aug 2026</div>
-  <div>
-    <h3 class="anchored">Mapping Dry-Season Smallholder Irrigation in Zambia</h3>
-    <div class="role">Graduate Research Assistant · Water, Vegetation &amp; Society (WAVES) Lab, UCSB · with Anna Boser &amp; Kelly Caylor</div>
-    <ul>
-      <li>Designed a satellite image labeling protocol and led 4 undergraduates to label 2,325 images at 933 locations,
-      building a benchmark ML dataset. Irrigation appeared at 27% of sites, about 400 km² with no prior record.</li>
-      <li>Engineered an HPC pipeline (SLURM, Earth Engine, Python) that has downloaded 1.4M+ Sentinel-2 time-series
-      stacks (50M+ images) for 188K locations over 10 years, with job recovery and QA checks.</li>
-      <li>Spent summer 2025 in Lusaka with the University of Zambia. I built an R Shiny data explorer for local
-      stakeholders, gave three seminars, and held ten meetings with researchers, NGOs, and government officials.</li>
-    </ul>
-    <div class="tags"><span class="tag water">Irrigation</span><span class="tag">Sentinel-2</span><span class="tag">Machine learning</span><span class="tag">HPC</span><span class="tag">Shiny</span></div>
-    <div class="links"><a href="#zambia-explorer"><i class="bi bi-window"></i> About the Shiny explorer</a><span class="muted"><i class="bi bi-lock"></i> Code in a private lab repository</span></div>
-  </div>
-</div>
-
-<div class="entry" id="redshanks">
-  <div class="entry-when">Dec 2024 – Jun 2025</div>
-  <div>
-    <h3 class="anchored">Fuel-Reduction Impacts &amp; Redshanks Habitat</h3>
-    <div class="role">Conservation Intern · Los Padres ForestWatch</div>
-    <p>GIS habitat and vegetation analyses evaluating the ecological impacts of proposed U.S. Forest Service
-    fuel-reduction projects, producing spatial layers to support conservation-focused alternatives, plus a
-    distribution analysis of <em>Adenostoma sparsifolium</em> (Redshanks) for climate adaptation planning.</p>
-    <div class="tags"><span class="tag land">Chaparral</span><span class="tag">ArcGIS Pro</span><span class="tag">R</span></div>
-    <div class="links"><a href="https://github.com/jacksoncoldiron/LPFW_RiskReduction_GIS"><i class="bi bi-github"></i> GIS processing code</a></div>
-  </div>
-</div>
-
+  <p class="more"><a class="btn-pill ghost" href="research.html">All research <i class="bi bi-arrow-right"></i></a></p>
 </section>
 
 <!-- PROJECTS -->
 <section class="section" id="projects">
   <div class="eyebrow">Projects</div>
   <h2 class="section-title anchored">Applied projects &amp; apps</h2>
-  <div class="card-grid two" style="margin-top:.5rem">
-
-  <div class="jc-card lift" id="amazonia">
-    <div class="card-meta">Master's group project · Conservation International · 2025–26</div>
-    <h3 class="anchored">Assessing the Climate Change Exposures to Indigenous Peoples and Local Communities in Amazonia</h3>
-    <p>As Data Manager, partnered with Conservation International's Global IPLC Center to assess how climate risks
-    intersect with Indigenous Peoples' and Local Communities' territories across Amazonia, and what that means for
-    irrecoverable carbon and biodiversity. Built ArcGIS Pro and R models to identify territories suited to
-    conservation and restoration based on land use, land-cover transitions, and ecological climate-buffering
-    properties, within a rights-based framework aimed at 30×30 and COP30 in Belém. Faculty advisor: Bruce Kendall.</p>
-    <div class="tags"><span class="tag land">Amazonia</span><span class="tag dune">Climate justice</span><span class="tag">ArcGIS Pro</span><span class="tag">R · prioritizr</span></div>
-    <div class="card-links"><span class="private"><i class="bi bi-lock"></i> Group repository (private)</span></div>
+  <p class="theme-intro">Reports, watershed plans, and interactive tools built with NGOs, researchers, and classmates.</p>
+  <div class="mini-grid n6">
+    <a class="mini" href="projects.html#amazonia"><img src="media/projects/amazonia.webp" alt="" loading="lazy"><span>Climate exposure in Amazonia</span></a>
+    <a class="mini" href="projects.html#zambia-explorer"><img src="media/projects/zambia-explorer.webp" alt="" loading="lazy"><span>Zambia irrigation explorer</span></a>
+    <a class="mini" href="projects.html#merced"><img src="media/projects/merced.webp" alt="" loading="lazy"><span>Merced River watershed</span></a>
+    <a class="mini" href="projects.html#dunes"><img src="media/projects/dunes.webp" alt="" loading="lazy"><span>Coastal dune restoration</span></a>
+    <a class="mini" href="projects.html#salinas"><img src="media/projects/salinas.webp" alt="" loading="lazy"><span>Salinas River watershed</span></a>
+    <a class="mini" href="projects.html#intercropping"><img src="media/projects/intercropping.webp" alt="" loading="lazy"><span>Intercropping explorer</span></a>
   </div>
-
-  <div class="jc-card lift" id="merced">
-    <div class="card-meta">Watershed analysis · Bren School · 2026</div>
-    <h3 class="anchored">Merced River Watershed Analysis</h3>
-    <p>An integrated characterization of the 3,300 km² Merced River system, covering flow regime alteration, sediment
-    transport, and lower-reach channel geomorphology. Flow-duration and flood-frequency curves show an 80% reduction in
-    mean annual flood from dam operations and permanent sediment immobility in the lower reach.</p>
-    <div class="tags"><span class="tag water">Hydrology</span><span class="tag water">Geomorphology</span><span class="tag">R</span></div>
-  </div>
-
-  <div class="jc-card lift" id="zambia-explorer">
-    <div class="card-meta">R Shiny app · Zambia · 2025</div>
-    <h3 class="anchored">Zambia Smallholder Irrigation Explorer</h3>
-    <p>A data explorer built for Zambian researchers, NGOs, and government partners to browse where dry-season
-    smallholder irrigation was detected across the country, from 2,325 labeled satellite images at 933 sites. I
-    built it during a summer with the University of Zambia in Lusaka and shaped it through ten stakeholder meetings.</p>
-    <div class="tags"><span class="tag water">Irrigation</span><span class="tag">Shiny</span><span class="tag">leaflet</span><span class="tag">sf</span></div>
-    <div class="card-links">
-      <!-- EDIT: add the deployed app URL here when available -->
-      <a href="#zambia"><i class="bi bi-arrow-right"></i> The research behind it</a>
-      <span class="private"><i class="bi bi-lock"></i> Lab repository (private)</span>
-    </div>
-  </div>
-
-  <div class="jc-card lift" id="dunes">
-    <div class="card-meta">Policy analysis · UCSB Geography · 2025</div>
-    <h3 class="anchored">Coastal Dune Restoration in Sea-Level Rise Planning</h3>
-    <p>A systematic content analysis of 55 California sea-level rise adaptation plans, each coded into a 27-variable
-    dataset. About 95% of jurisdictions mention dunes, but most engage only at a low level, and native planting is
-    proposed nearly 4× as often as invasive removal. I developed a "recognition–action gap" framework from the
-    findings and paired it with mapping of historic dune extent, NOAA inundation projections, and CalEnviroScreen to
-    prioritize restoration that protects disadvantaged communities.</p>
-    <div class="tags"><span class="tag dune">Coastal adaptation</span><span class="tag dune">Nature-based solutions</span><span class="tag">ArcGIS</span></div>
-  </div>
-
-  <div class="jc-card lift" id="salinas">
-    <div class="card-meta">Groundwater management · Bren School · 2025</div>
-    <h3 class="anchored">Salinas River Watershed: Sustainable Water Management Plan</h3>
-    <p>Synthesized climate, hydrologic, land-use, population, and water-use data into a management plan for the Salinas
-    River Watershed. Recommendations integrate recharge enhancement, irrigation-efficiency analysis, and
-    land-use-specific BMPs to reduce overdraft and support SGMA compliance.</p>
-    <div class="tags"><span class="tag water">SGMA</span><span class="tag">ArcGIS Pro</span><span class="tag">R</span></div>
-    <div class="card-links"><a href="media/salinas_watershed_plan.pdf"><i class="bi bi-file-earmark-pdf"></i> Read the plan (PDF)</a></div>
-  </div>
-
-  <div class="jc-card lift" id="intercropping">
-    <div class="card-meta">R Shiny app · Bren School · 2025</div>
-    <h3 class="anchored">Global Intercropping Meta-Analysis Explorer</h3>
-    <p>An interactive R Shiny app for a global meta-analysis of intercropping experiments, with map, time-series, and
-    crop-pair views, plus a PCA on land-equivalent-ratio metrics to find what drives yield gains and input reductions.</p>
-    <div class="tags"><span class="tag land">Agroecology</span><span class="tag">Shiny</span><span class="tag">PCA</span></div>
-    <div class="card-links">
-      <a href="https://github.com/jacksoncoldiron/shiny_intercropping_jc_nd_ig"><i class="bi bi-github"></i> Code</a>
-      <!-- EDIT: add <a href="https://...shinyapps.io/...">Live app</a> if deployed -->
-    </div>
-  </div>
-
-</div>
-
-
-  <h3 class="subhead anchored" id="course-projects">Course projects</h3>
-  <div class="card-grid">
-
-  <div class="jc-card">
-    <div class="card-meta">Literature review &amp; interviews · 2024</div>
-    <h3 class="anchored">SGMA, Biodiversity &amp; Land Repurposing</h3>
-    <p>Seven expert interviews and a literature review on how SGMA-driven fallowing affects biodiversity, and on
-    incentives for multi-benefit land repurposing in the Central Valley.</p>
-    <div class="tags"><span class="tag water">SGMA</span><span class="tag land">Land repurposing</span></div>
-  </div>
-
-  <a class="jc-card" href="https://github.com/jacksoncoldiron/aquaculture-suitability-analysis">
-    <div class="card-meta">R · Marine spatial planning</div>
-    <h3 class="anchored">West Coast Aquaculture Suitability</h3>
-    <p>Which West Coast EEZs suit Pacific oysters and giant kelp, based on sea-surface temperature and depth,
-    with a San Francisco Bay case study.</p>
-    <div class="tags"><span class="tag water">Ocean</span><span class="tag">terra</span></div>
-  </a>
-
-  <a class="jc-card" href="https://github.com/jacksoncoldiron/Texas-WinterStorm-Blackout-Analysis">
-    <div class="card-meta">R · Night lights</div>
-    <h3 class="anchored">Texas Winter Storm Blackouts</h3>
-    <p>VIIRS night lights, OpenStreetMap, and census data to find which Houston homes lost power in the February
-    2021 storm and whether outages fell harder on lower-income areas.</p>
-    <div class="tags"><span class="tag">VIIRS</span><span class="tag">sf · stars</span></div>
-  </a>
-
-  <a class="jc-card" href="https://github.com/jacksoncoldiron/Redlining-EJ-LosAngeles">
-    <div class="card-meta">R · Environmental justice</div>
-    <h3 class="anchored">Redlining &amp; Environmental Justice in LA</h3>
-    <p>How 1930s HOLC redlining grades track today's PM2.5, income, and life-expectancy burdens, and how they bias
-    where citizen scientists record birds.</p>
-    <div class="tags"><span class="tag dune">EJ</span><span class="tag">tmap</span></div>
-  </a>
-
-  <a class="jc-card" href="https://github.com/jacksoncoldiron/ESM232_AlmondModel">
-    <div class="card-meta">R · Environmental modeling</div>
-    <h3 class="anchored">Almond Yield &amp; Climate</h3>
-    <p>A reproducible, function-based R model of almond yield anomalies as a function of temperature and
-    precipitation drivers.</p>
-    <div class="tags"><span class="tag land">Agriculture</span><span class="tag">Modeling</span></div>
-  </a>
-
-</div>
-
-
-  <p class="muted" style="margin-top:1.5rem">More on <a href="https://github.com/jacksoncoldiron">GitHub <i class="bi bi-arrow-up-right"></i></a></p>
+  <p class="more"><a class="btn-pill ghost" href="projects.html">All projects <i class="bi bi-arrow-right"></i></a></p>
 </section>
 
 <!-- PUBLICATIONS -->
@@ -483,6 +290,10 @@ background-size: cover;
 
 <h3 style="font-size:1.1rem;margin-top:1.6rem" class="anchored">Reports &amp; interactive products</h3>
 <ul class="pubs">
+  <li><strong>Assessing Climate Exposures to Indigenous Peoples &amp; Local Communities and the Nature within their Territories in Amazonia</strong> (2026).
+    Bren School &amp; Conservation International. <a href="https://bren.ucsb.edu/sites/default/files/2026-04/Assessing%20Climate%20Exposures%20to%20IPs%20and%20LCs%20and%20the%20Nature%20within%20their%20Territories%20In%20Amazonia_Executive%20Summary.pdf">Executive summary</a> · <a href="https://bren.ucsb.edu/sites/default/files/2026-04/Final%20Report%20-%20IPLC%20Climate%20Nexus.pdf">Final report</a></li>
+  <li><strong>Merced River Watershed Analysis</strong> (2026). Bren School.
+    <a href="media/merced_watershed_analysis.pdf">PDF</a></li>
   <li><strong>Salinas River Watershed Sustainable Water Management Plan</strong> (2025). Bren School.
     <a href="media/salinas_watershed_plan.pdf">PDF</a></li>
 </ul>
@@ -507,6 +318,7 @@ background-size: cover;
   <div class="about-grid">
     <div>
       <ul class="roles">
+        <li><span class="when">2026 – now</span><div><strong>Staff Research Associate</strong><span>Jasechko Lab, Bren School, UCSB</span></div></li>
         <li><span class="when">2026 – now</span><div><strong>Groundwater Policy Intern</strong><span>Environmental Defense Fund</span></div></li>
         <li><span class="when">2025 – 26</span><div><strong>Arnhold Graduate Fellow</strong><span>Larsen Lab, UCSB &amp; Conservation International</span></div></li>
         <li><span class="when">2024 – 26</span><div><strong>Graduate Research Assistant</strong><span>Water, Vegetation &amp; Society Lab, UCSB</span></div></li>
@@ -526,8 +338,7 @@ background-size: cover;
         <li><span class="when">2021</span><div><strong>BBA, Finance &amp; Urban Land Economics</strong><span>University of Wisconsin–Madison · 3.67 GPA</span></div></li>
       </ul>
       <p style="margin-top:1.4rem">
-        <!-- <a class="btn-pill dark" href="media/Coldiron_CV.pdf"><i class="bi bi-download"></i> Download CV (PDF)</a> -->
-        <a class="btn-pill ghost" href="mailto:jcoldiron@bren.ucsb.edu"><i class="bi bi-envelope"></i> Request full CV</a>
+        <a class="btn-pill dark" href="media/Coldiron_CV.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-person"></i> Full CV (PDF)</a>
       </p>
     </div>
     <div class="skill-grid" style="grid-template-columns:1fr">
@@ -1008,6 +819,9 @@ background-size: cover;
     setH(); onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", setH);
+    window.addEventListener("load", setH);   // again once fonts have settled the navbar height
+    // Quarto changes the body padding when the navbar height settles; follow it
+    new MutationObserver(setH).observe(b, { attributes: true, attributeFilter: ["style"] });
   })();
 </script>
 

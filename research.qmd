@@ -1,0 +1,103 @@
+---
+title: "Research"
+pagetitle: "Research · Jackson Coldiron"
+description: "How water, food, and land systems are changing, and what managers can do about it."
+page-layout: full
+toc: false
+---
+
+<!--
+  RESEARCH: one <article class="tile"> per project, most important first.
+  Photo = media/projects/<name>.webp (square, 900 px). The text inside <details> is hidden until "Description" is clicked.
+  The home page shows a short overview of the same projects (index.qmd, #research).
+-->
+
+::: {.column-screen}
+```{=html}
+<div class="wrap tiles-page">
+<div class="tile-grid">
+  <article class="tile" id="groundwater">
+    <a class="tile-img" href="https://groundwateraccounting.org" target="_blank" rel="noopener"><img src="media/projects/groundwater.webp" alt="Groundwater Accounting Platform logo" loading="lazy" width="900" height="900"></a>
+    <h2 class="tile-title">Groundwater Accounting Landscape Analysis</h2>
+    <div class="tags"><span class="tag water">SGMA</span><span class="tag water">Groundwater</span><span class="tag">Policy analysis</span><span class="tag">Python</span></div>
+    <div class="tile-links"><a href="https://groundwateraccounting.org" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Platform</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Jun 2026 – present<br>Groundwater Policy Intern · Environmental Defense Fund · funded by California DWR</p>
+      <p>Leading a policy and literature landscape analysis to inform a statewide Groundwater Accounting Platform.
+    I synthesized 65 peer-reviewed papers and 65+ groundwater plans, rules, and reports (20,000+ pages) from six
+    subbasins, coding 690+ quote-verified findings on stream depletion, multi-benefit land repurposing, and
+    community equity that inform best-practice recommendations to DWR.</p>
+    </details>
+  </article>
+
+  <article class="tile" id="landscapes">
+    <div class="tile-img"><img src="media/projects/sparcle.webp" alt="Grapevines growing beneath raised solar panels" loading="lazy" width="900" height="900"></div>
+    <p class="tile-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Dispositivi_monitoraggio_in_vigneto_agrovoltaico.jpeg" target="_blank" rel="noopener">Emilio Roggero</a>, CC0 public domain</p>
+    <h2 class="tile-title">Agroforestry &amp; Agrivoltaic Suitability Across Sub-Saharan Africa (SPARCLE)</h2>
+    <div class="tags"><span class="tag land">Agroforestry</span><span class="tag sand">Agrivoltaics</span><span class="tag">Multi-criteria analysis</span><span class="tag">R · terra</span><span class="tag">CHELSA</span></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Oct 2025 – Sep 2026<br>Arnhold Graduate Fellow · Larsen Lab (UCSB) &amp; Conservation International</p>
+      <p>Built continental-scale R geospatial pipelines that harmonize 10+ climate, soil, land-cover, and
+    socioeconomic layers at 1 km to map suitability for agroforestry and agrivoltaic systems under current
+    conditions and two climate scenarios (SSP1-2.6, SSP3-7.0). Quantified crop-yield co-benefits under shading and
+    electricity-generation potential. Led a submission-ready manuscript for <em>Environmental Research Letters</em>
+    with faculty advisors and Conservation International.</p>
+    </details>
+  </article>
+
+  <article class="tile" id="irrigation">
+    <a class="tile-img" href="https://github.com/jacksoncoldiron/SIF-Analysis" target="_blank" rel="noopener"><img src="media/projects/irrigation.webp" alt="Satellite view of center-pivot irrigated fields" loading="lazy" width="900" height="900"></a>
+    <p class="tile-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Irrigation_water_use-_Center-pivot_irrigation_(17858228815).jpg" target="_blank" rel="noopener">U.S. Geological Survey</a>, public domain</p>
+    <h2 class="tile-title">Does Irrigation Buffer Crops Against Drought?</h2>
+    <div class="tags"><span class="tag water">Evapotranspiration</span><span class="tag">SIF</span><span class="tag">OpenET</span><span class="tag">Python · xarray</span></div>
+    <div class="tile-links"><a href="https://github.com/jacksoncoldiron/SIF-Analysis" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Aug 2025 – present<br>Independent research · UCSB Geography · advisor: Zoe Pierrat</p>
+      <p>Isolating the human contribution to evapotranspiration by comparing OpenET satellite-derived ET with NLDAS
+    modeled ET across Western U.S. croplands, to estimate consumptive water use and aquifer drawdown. Using
+    solar-induced chlorophyll fluorescence (SIF) across 434,000+ pixel-months (2015–2024), I find that irrigation
+    buffers crop photosynthesis under moderate drought, with 83.7% of irrigated pixels showing a positive
+    buffering signal, but loses effectiveness under severe drought.</p>
+    </details>
+  </article>
+
+  <article class="tile" id="zambia">
+    <a class="tile-img" href="https://jacksoncoldiron.shinyapps.io/zambia-irrigation-explorer/" target="_blank" rel="noopener"><img src="media/projects/zambia-team.webp" alt="Jackson and research partners outside the Zambia Agriculture Research Institute" loading="lazy" width="900" height="900"></a>
+    <h2 class="tile-title">Mapping Dry-Season Smallholder Irrigation in Zambia</h2>
+    <div class="tags"><span class="tag water">Irrigation</span><span class="tag">Sentinel-2</span><span class="tag">Machine learning</span><span class="tag">HPC</span><span class="tag">Shiny</span></div>
+    <div class="tile-links"><a href="https://jacksoncoldiron.shinyapps.io/zambia-irrigation-explorer/" target="_blank" rel="noopener"><i class="bi bi-window"></i> Irrigation explorer</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Nov 2024 – Aug 2026<br>Graduate Research Assistant · Water, Vegetation &amp; Society (WAVES) Lab, UCSB · with Anna Boser &amp; Kelly Caylor</p>
+      <ul>
+      <li>Designed a satellite image labeling protocol and led 4 undergraduates to label 2,325 images at 933 locations,
+      building a benchmark ML dataset. Irrigation appeared at 27% of sites, about 400 km² with no prior record.</li>
+      <li>Engineered an HPC pipeline (SLURM, Earth Engine, Python) that has downloaded 1.4M+ Sentinel-2 time-series
+      stacks (50M+ images) for 188K locations over 10 years, with job recovery and QA checks.</li>
+      <li>Spent summer 2025 in Lusaka with the University of Zambia. I built an R Shiny data explorer for local
+      stakeholders, gave three seminars, and held ten meetings with researchers, NGOs, and government officials.</li>
+    </ul>
+    </details>
+  </article>
+
+  <article class="tile" id="redshanks">
+    <a class="tile-img" href="https://github.com/jacksoncoldiron/LPFW_RiskReduction_GIS" target="_blank" rel="noopener"><img src="media/projects/los-padres.webp" alt="Evening light on chaparral ridges in Los Padres National Forest" loading="lazy" width="900" height="900"></a>
+    <h2 class="tile-title">Fuel-Reduction Impacts &amp; Redshanks Habitat</h2>
+    <div class="tags"><span class="tag land">Chaparral</span><span class="tag">ArcGIS Pro</span><span class="tag">R</span></div>
+    <div class="tile-links"><a href="https://github.com/jacksoncoldiron/LPFW_RiskReduction_GIS" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Dec 2024 – Jun 2025<br>Conservation Intern · Los Padres ForestWatch</p>
+      <p>GIS habitat and vegetation analyses evaluating the ecological impacts of proposed U.S. Forest Service
+    fuel-reduction projects, producing spatial layers to support conservation-focused alternatives, plus a
+    distribution analysis of <em>Adenostoma sparsifolium</em> (Redshanks) for climate adaptation planning.</p>
+    </details>
+  </article>
+</div>
+
+</div>
+```
+:::

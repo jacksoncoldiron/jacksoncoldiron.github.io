@@ -1,0 +1,120 @@
+---
+title: "Projects"
+pagetitle: "Projects · Jackson Coldiron"
+description: "Applied projects, reports, and apps."
+page-layout: full
+toc: false
+---
+
+<!--
+  PROJECTS: one <article class="tile"> per project. The photo links straight to the main output (report or app).
+  Photo = media/projects/<name>.webp (square, 900 px). The text inside <details> is hidden until "Description" is clicked.
+  The home page shows a short overview of the same projects (index.qmd, #projects).
+-->
+
+::: {.column-screen}
+```{=html}
+<div class="wrap tiles-page">
+<div class="tile-grid">
+  <article class="tile" id="amazonia">
+    <a class="tile-img" href="https://bren.ucsb.edu/sites/default/files/2026-04/Assessing%20Climate%20Exposures%20to%20IPs%20and%20LCs%20and%20the%20Nature%20within%20their%20Territories%20In%20Amazonia_Executive%20Summary.pdf" target="_blank" rel="noopener"><img src="media/projects/amazonia.webp" alt="The Juruá River winding through the Brazilian Amazon, seen from the International Space Station" loading="lazy" width="900" height="900"></a>
+    <p class="tile-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:City_of_Carauari,_the_Juru%C3%A1_River_and_its_tributaries,_taken_from_the_International_Space_Station.jpg" target="_blank" rel="noopener">NASA</a>, public domain (color adjusted)</p>
+    <h2 class="tile-title">Assessing the Climate Change Exposures to Indigenous Peoples and Local Communities in Amazonia</h2>
+    <div class="tags"><span class="tag land">Amazonia</span><span class="tag dune">Climate justice</span><span class="tag">ArcGIS Pro</span><span class="tag">R · prioritizr</span></div>
+    <div class="tile-links"><a href="https://bren.ucsb.edu/sites/default/files/2026-04/Assessing%20Climate%20Exposures%20to%20IPs%20and%20LCs%20and%20the%20Nature%20within%20their%20Territories%20In%20Amazonia_Executive%20Summary.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> Executive summary</a><a href="https://bren.ucsb.edu/sites/default/files/2026-04/Final%20Report%20-%20IPLC%20Climate%20Nexus.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> Final report</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Master's group project · Conservation International · 2025–26</p>
+      <p>As Data Manager, partnered with Conservation International's Global IPLC Center to assess how climate risks
+    intersect with Indigenous Peoples' and Local Communities' territories across Amazonia, and what that means for
+    irrecoverable carbon and biodiversity. Built ArcGIS Pro and R models to identify territories suited to
+    conservation and restoration based on land use, land-cover transitions, and ecological climate-buffering
+    properties, within a rights-based framework aimed at 30×30 and COP30 in Belém. Faculty advisor: Bruce Kendall.</p>
+    </details>
+  </article>
+
+  <article class="tile" id="zambia-explorer">
+    <a class="tile-img" href="https://jacksoncoldiron.shinyapps.io/zambia-irrigation-explorer/" target="_blank" rel="noopener"><img src="media/projects/zambia-explorer.webp" alt="Screenshot of the Zambia Irrigation Explorer map" loading="lazy" width="900" height="900"></a>
+    <h2 class="tile-title">Zambia Smallholder Irrigation Explorer</h2>
+    <div class="tags"><span class="tag water">Irrigation</span><span class="tag">Shiny</span><span class="tag">leaflet</span><span class="tag">sf</span></div>
+    <div class="tile-links"><a href="https://jacksoncoldiron.shinyapps.io/zambia-irrigation-explorer/" target="_blank" rel="noopener"><i class="bi bi-window"></i> Open the explorer</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">R Shiny app · Zambia · 2025</p>
+      <p>A data explorer built for Zambian researchers, NGOs, and government partners to browse where dry-season
+    smallholder irrigation was detected across the country, from 2,325 labeled satellite images at 933 sites. I
+    built it during a summer with the University of Zambia in Lusaka and shaped it through ten stakeholder meetings.</p>
+    </details>
+  </article>
+
+  <article class="tile" id="merced">
+    <a class="tile-img" href="media/merced_watershed_analysis.pdf"><img src="media/projects/merced.webp" alt="Merced River in Yosemite Valley" loading="lazy" width="900" height="900"></a>
+    <p class="tile-credit">Photo: Stephane Christae</p>
+    <h2 class="tile-title">Merced River Watershed Analysis</h2>
+    <div class="tags"><span class="tag water">Hydrology</span><span class="tag water">Geomorphology</span><span class="tag">R</span></div>
+    <div class="tile-links"><a href="media/merced_watershed_analysis.pdf"><i class="bi bi-file-earmark-pdf"></i> Read the report</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Watershed analysis · Bren School · 2026</p>
+      <p>An integrated characterization of the 3,300 km² Merced River system, covering flow regime alteration, sediment
+    transport, and lower-reach channel geomorphology. Flow-duration and flood-frequency curves show an 80% reduction in
+    mean annual flood from dam operations and permanent sediment immobility in the lower reach.</p>
+    </details>
+  </article>
+
+  <article class="tile" id="dunes">
+    <div class="tile-img"><img src="media/projects/dunes.webp" alt="Vegetated coastal dunes with the ocean behind" loading="lazy" width="900" height="900"></div>
+    <h2 class="tile-title">Coastal Dune Restoration in Sea-Level Rise Planning</h2>
+    <div class="tags"><span class="tag dune">Coastal adaptation</span><span class="tag dune">Nature-based solutions</span><span class="tag">ArcGIS</span></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Policy analysis · UCSB Geography · 2025</p>
+      <p>A systematic content analysis of 55 California sea-level rise adaptation plans, each coded into a 27-variable
+    dataset. About 95% of jurisdictions mention dunes, but most engage only at a low level, and native planting is
+    proposed nearly 4× as often as invasive removal. I developed a "recognition–action gap" framework from the
+    findings and paired it with mapping of historic dune extent, NOAA inundation projections, and CalEnviroScreen to
+    prioritize restoration that protects disadvantaged communities.</p>
+    </details>
+  </article>
+
+  <article class="tile" id="salinas">
+    <a class="tile-img" href="media/salinas_watershed_plan.pdf"><img src="media/projects/salinas.webp" alt="Salinas River" loading="lazy" width="900" height="900"></a>
+    <p class="tile-credit">Photo: Liliana Perez-Ordaz</p>
+    <h2 class="tile-title">Salinas River Watershed: Sustainable Water Management Plan</h2>
+    <div class="tags"><span class="tag water">SGMA</span><span class="tag">ArcGIS Pro</span><span class="tag">R</span></div>
+    <div class="tile-links"><a href="media/salinas_watershed_plan.pdf"><i class="bi bi-file-earmark-pdf"></i> Read the plan</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Groundwater management · Bren School · 2025</p>
+      <p>Synthesized climate, hydrologic, land-use, population, and water-use data into a management plan for the Salinas
+    River Watershed. Recommendations integrate recharge enhancement, irrigation-efficiency analysis, and
+    land-use-specific BMPs to reduce overdraft and support SGMA compliance.</p>
+    </details>
+  </article>
+
+  <article class="tile" id="intercropping">
+    <a class="tile-img" href="https://jacksoncoldiron.shinyapps.io/shiny/" target="_blank" rel="noopener"><img src="media/projects/intercropping.webp" alt="Screenshot of the Intercropping Around the World app" loading="lazy" width="900" height="900"></a>
+    <h2 class="tile-title">Global Intercropping Meta-Analysis Explorer</h2>
+    <div class="tags"><span class="tag land">Agroecology</span><span class="tag">Shiny</span><span class="tag">PCA</span></div>
+    <div class="tile-links"><a href="https://jacksoncoldiron.shinyapps.io/shiny/" target="_blank" rel="noopener"><i class="bi bi-window"></i> Open the app</a><a href="https://github.com/jacksoncoldiron/shiny_intercropping_jc_nd_ig" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">R Shiny app · Bren School · 2025</p>
+      <p>An interactive R Shiny app for a global meta-analysis of intercropping experiments, with map, time-series, and
+    crop-pair views, plus a PCA on land-equivalent-ratio metrics to find what drives yield gains and input reductions.</p>
+    </details>
+  </article>
+</div>
+
+<h2 class="subhead" id="course-projects">More projects</h2>
+<ul class="link-list">
+  <li><a href="https://github.com/jacksoncoldiron/aquaculture-suitability-analysis" target="_blank" rel="noopener"><span>West Coast Aquaculture Suitability</span><span class="k">Marine spatial planning</span><i class="bi bi-arrow-up-right"></i></a></li>
+  <li><a href="https://github.com/jacksoncoldiron/Texas-WinterStorm-Blackout-Analysis" target="_blank" rel="noopener"><span>Texas Winter Storm Blackouts</span><span class="k">Night lights</span><i class="bi bi-arrow-up-right"></i></a></li>
+  <li><a href="https://github.com/jacksoncoldiron/Redlining-EJ-LosAngeles" target="_blank" rel="noopener"><span>Redlining &amp; Environmental Justice in LA</span><span class="k">Environmental justice</span><i class="bi bi-arrow-up-right"></i></a></li>
+  <li><a href="https://github.com/jacksoncoldiron/ESM232_AlmondModel" target="_blank" rel="noopener"><span>Almond Yield &amp; Climate</span><span class="k">Environmental modeling</span><i class="bi bi-arrow-up-right"></i></a></li>
+  <li><a href="https://github.com/jacksoncoldiron/" target="_blank" rel="noopener"><span>Everything else on GitHub</span><i class="bi bi-arrow-up-right"></i></a></li>
+</ul>
+
+</div>
+```
+:::

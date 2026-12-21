@@ -18,7 +18,11 @@ as thin flowing contour lines. *The Carbon Wave* cover and the Dune covers are m
 | Brand guide (visual) | `brand.qmd` → `/brand.html` (linked in footer, hidden from search) |
 | Wave artwork | `scripts/make_waves.py` → `assets/waves-{hero,banner,lines}.svg` (line-only "flow" art; `waves-bands.svg` is the old filled version, unused) |
 | **Website copy (editable)** | **`content/Website_Copy.docx`**: all site text by page and section, for Jackson to edit in Word |
-| Photo map | `photography.qmd` + `assets/photo-map.{js,css}` reading `data/places.json` |
+| Research / Projects pages | `research.qmd`, `projects.qmd`: square photo tiles (`.tile`, images in `media/projects/*.webp`) with a click-to-open Description |
+| Personal page | `personal.qmd` + `assets/personal.{js,css}`: tabs `#cool-places` (map), `#photography` (camera roll, `#film`), `#backpacking` |
+| Photo map | Cool Places tab: `assets/photo-map.{js,css}` reading `data/places.json` |
+| Camera roll | `photos-inbox/photography/` and `photography/film/` → `build_photos.py --roll` → `media/photography/` + `data/photography.json` |
+| Trail maps | `data/trails/*.json` → `scripts/make_trail_maps.py` → `media/trails/*.webp` |
 | Photo pipeline | `scripts/build_photos.py`: `photos-inbox/<place>/` → `media/photos/` + `data/places.json` |
 
 ### Common commands
@@ -27,6 +31,7 @@ quarto render                          # build the whole site into docs/
 quarto preview                         # live-reload local preview
 python3 scripts/make_waves.py --seed 11   # regenerate wave art (try other seeds)
 python3 scripts/build_photos.py        # rebuild photo gallery from photos-inbox/
+python3 scripts/build_photos.py --roll # rebuild only the Nature Photography camera roll
 python3 scripts/build_photos.py --demo # restore sample placeholder gallery
 ```
 Publishing means running `quarto render`, then committing **both** the sources and `docs/`, then pushing to `main`.
@@ -50,6 +55,21 @@ When Jackson says "sync the website copy doc":
 3. Read the "Brand & design notes" section and act on that feedback, or raise questions about it.
 4. Re-render, check the pages visually, and regenerate the doc if the structure changed.
 The doc does **not** update the site automatically. The brand guide page (`brand.qmd`) is code, so feedback goes in the doc, not there.
+
+## Changelog: Dec 22, 2026: Research, Projects and Personal pages
+- **Research and Projects are separate pages again**; home keeps small photo-tile overviews that link to `research.html#id` / `projects.html#id`.
+  This supersedes the one-page structure below. Home also lost the tagline, numbers band ("Research at scale") and Toolkit.
+- **Banner** fills exactly one screen, so the fade ends before About. The photo was re-cropped taller to show more flowers.
+- **Personal page** replaces Cool Places, with three tabs. `photography.html` is now a redirect to `personal.html#cool-places`.
+- **Backpacking sources:** Golden Trout = Jackson's GPX; Mini JMT = his CalTopo plan; Santa Cruz Island and Sequoia = his trip docs;
+  W trek and Caples-Greenstone = OpenStreetMap trails. Confirmed by Jackson: Mini JMT is 146 km / 91 mi
+  (the CalTopo file), Santa Cruz Island was March 2026, the Caples-Greenstone hut itinerary, and the W trek west to east.
+- **CV:** `media/Coldiron_CV.pdf` is the newest PhD CV with the phone number removed. Replace the file to update it.
+- **Photo rule (Jackson):** any picture he didn't supply must be public domain, with a small credit under it (`.tile-credit`).
+  Currently: agrivoltaics = Emilio Roggero, CC0 (crops under panels; no grazing photos, SPARCLE does not cover grazing), center pivots = USGS, Amazon = NASA. Merced and Salinas photos come from his course reports
+  and are credited to the people named there; their license has not been confirmed.
+- Added the Staff Research Associate role (Jasechko Lab, from Sep 2026) to Experience.
+- The SGMA/biodiversity course project was dropped (nothing to link). `content/Website_Copy.docx` is now out of date; regenerate it before the next sync.
 
 ## Changelog: Nov 29, 2026: portfolio link removed, "Cool Places" rename
 - **Groundwater Accounting portfolio is no longer linked** (Jackson's request). Removed the "Interactive portfolio site" link
@@ -160,10 +180,10 @@ The doc does **not** update the site automatically. The brand guide page (`brand
 
 **Links and assets**
 - [ ] **Zambia Shiny app URL** (shinyapps.io / Posit Connect). Its code is in the private `anna-boser/smallholder-irrigation-dataset` repo.
-- [ ] **Intercropping Shiny app** live URL, if deployed.
+- [x] **Intercropping Shiny app**: https://jacksoncoldiron.shinyapps.io/shiny/
 - [ ] Decide on the **private repos**: make public, keep private, or publish a cleaned public copy:
       `multifunctional-landscapes`, `IPLC-Climate-Nexus/main-analysis`, `smallholder-irrigation-dataset(-archive)`, `dwr-landscape-analysis`.
-- [ ] A **CV PDF without your phone number** → `media/Coldiron_CV.pdf`, then uncomment the button in `cv.qmd`.
+- [x] A **CV PDF without your phone number** → `media/Coldiron_CV.pdf` (linked from Experience).
 - [ ] Google Scholar / ORCID IDs (add to navbar + research page once you have them).
 - [ ] 1–3 figures or maps from your research (PNG/SVG) to turn the project cards into image cards. This is the biggest visual upgrade available.
 - [ ] **Photos** (see below).

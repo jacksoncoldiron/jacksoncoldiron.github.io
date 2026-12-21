@@ -14,6 +14,9 @@ Workflow
            IMG_0419.jpg
          new-zealand-whakatane/
            ...
+         photography/         <- camera roll for the Nature Photography tab (not on the map)
+           IMG_0037.JPG
+           film/              <- shown in the Film section
 
 2. Run:   python3 scripts/build_photos.py
 3. Re-render the site:  quarto render
@@ -24,12 +27,15 @@ What it does
   and strips ALL metadata from the published copies (so precise GPS never ships).
 * Places each folder on the map at the median GPS location of its photos
   (or at `lat`/`lng` from place.yml if you want to override / photos lack GPS).
-* Writes `data/places.json`, which photography.qmd reads.
+* Writes `data/places.json`, which personal.qmd reads.
+* Turns photos-inbox/photography/ into media/photography/ + data/photography.json (newest first).
+  `python3 scripts/build_photos.py --roll` rebuilds only that part.
 
 `python3 scripts/build_photos.py --demo` regenerates the sample placeholder gallery.
 """
 
 import argparse
+import hashlib
 import json
 import shutil
 import statistics
@@ -51,6 +57,9 @@ ROOT = Path(__file__).resolve().parent.parent
 INBOX = ROOT / "photos-inbox"
 OUT_MEDIA = ROOT / "media" / "photos"
 OUT_JSON = ROOT / "data" / "places.json"
+ROLL_IN = INBOX / "photography"
+ROLL_MEDIA = ROOT / "media" / "photography"
+ROLL_JSON = ROOT / "data" / "photography.json"
 
 FULL_PX = 1800      # long edge of carousel images
 THUMB_PX = 520      # long edge of thumbnails
@@ -135,7 +144,7 @@ def build():
     OUT_MEDIA.mkdir(parents=True)
 
     with tempfile.TemporaryDirectory() as tmp:
-        for folder in sorted(p for p in INBOX.iterdir() if p.is_dir()):
+        for folder in sorted(p for p in INBOX.iterdir() if p.is_dir() and p != ROLL_IN):
             slug = folder.name.lower().replace(" ", "-").replace("_", "-")
             meta = read_yaml(folder / "place.yml")
             captions = read_yaml(folder / "captions.yml")
@@ -198,6 +207,40 @@ def build():
     OUT_JSON.parent.mkdir(exist_ok=True)
     OUT_JSON.write_text(json.dumps(places, indent=1, ensure_ascii=False))
     print(f"wrote {OUT_JSON.relative_to(ROOT)} with {len(places)} places")
+
+
+# ---------------------------------------------------------------- camera roll
+def build_roll():
+    """photos-inbox/photography/*.jpg -> nature section, photography/film/* -> film section."""
+    if not ROLL_IN.exists():
+        return
+    if ROLL_MEDIA.exists():
+        shutil.rmtree(ROLL_MEDIA)
+    out = {}
+    with tempfile.TemporaryDirectory() as tmp:
+        for key, folder in (("nature", ROLL_IN), ("film", ROLL_IN / "film")):
+            (ROLL_MEDIA / key).mkdir(parents=True)
+            seen, items = set(), []
+            for f in sorted(folder.glob("*")):
+                if f.suffix.lower() not in IMAGE_EXT or f.name.startswith("."):
+                    continue
+                digest = hashlib.md5(f.read_bytes()).hexdigest()
+                if digest in seen:      # exact duplicate export
+                    print(f"  - skipped duplicate {f.name}")
+                    continue
+                seen.add(digest)
+                img = open_image(f, tmp)
+                items.append((exif_info(img)[2] or "", f.name, ImageOps.exif_transpose(img)))
+            if key == "nature":
+                items.sort(key=lambda t: t[:2], reverse=True)   # newest first; film stays in roll order
+            out[key] = []
+            for i, (_, _, img) in enumerate(items, 1):
+                w, h = save_resized(img, ROLL_MEDIA / key / f"{i:02d}.webp", FULL_PX)
+                save_resized(img, ROLL_MEDIA / key / f"{i:02d}-thumb.webp", 640)
+                base = f"media/photography/{key}/{i:02d}"
+                out[key].append({"src": f"{base}.webp", "thumb": f"{base}-thumb.webp", "w": w, "h": h})
+            print(f"  ✓ photography/{key}: {len(items)} photos")
+    ROLL_JSON.write_text(json.dumps(out, indent=1))
 
 
 # ---------------------------------------------------------------- demo data
@@ -267,5 +310,11 @@ def build_demo():
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true", help="generate sample placeholder gallery")
+    ap.add_argument("--roll", action="store_true", help="only rebuild the Nature Photography camera roll")
     args = ap.parse_args()
-    build_demo() if args.demo else build()
+    if args.demo:
+        build_demo()
+    else:
+        if not args.roll:
+            build()
+        build_roll()

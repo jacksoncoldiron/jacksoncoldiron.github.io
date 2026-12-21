@@ -6,11 +6,11 @@
   document.body.appendChild($("pm-modal")); // escape any parent stacking context
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  // sit the map flush under the navbar, whatever spacing Quarto adds above the content
-  const wrap = document.querySelector(".pm-wrap"), header = document.getElementById("quarto-header");
+  // sit the page flush under the navbar, whatever spacing Quarto adds above the content
+  const wrap = document.querySelector(".personal"), header = document.getElementById("quarto-header");
   const snap = () => {
     if (!wrap || !header) return;
-    const gap = wrap.getBoundingClientRect().top - header.getBoundingClientRect().bottom;
+    const gap = wrap.getBoundingClientRect().top + window.scrollY - header.offsetHeight;
     wrap.style.marginTop = (parseFloat(getComputedStyle(wrap).marginTop) - gap) + "px";
   };
   snap();
@@ -86,7 +86,10 @@
       list.appendChild(li);
     });
     map.addLayer(cluster);
-    if (bounds.length) {
+    // the map can only be fitted while its tab is visible
+    const fit = () => {
+      map.invalidateSize();
+      if (!bounds.length || !map.getSize().x) return false;
       // leave room for the side panel only when the map is wide enough to spare it
       const wide = map.getSize().x > 1100;
       map.fitBounds(bounds, { paddingTopLeft: [wide ? 380 : 30, 40], paddingBottomRight: [40, 40], maxZoom: 6 });
@@ -96,7 +99,13 @@
         const med = (a) => a.slice().sort((x, y) => x - y)[Math.floor(a.length / 2)];
         map.setView([med(bounds.map((b) => b[0])), med(bounds.map((b) => b[1]))], map.getZoom());
       }
-    }
+      return true;
+    };
+    let fitted = fit();
+    document.addEventListener("personal:tab", (e) => {
+      if (e.detail !== "cool-places") return;
+      if (fitted) map.invalidateSize(); else fitted = fit();
+    });
   }
 
   // ---------- carousel ----------

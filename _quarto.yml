@@ -5,10 +5,12 @@ project:
     - assets/
     - data/
     - media/photos/
+    - media/photography/
+    - media/projects/*.webp
+    - media/trails/
     - media/*.pdf
     - media/headshot.jpg
-    - research.html     # redirect stubs: old page URLs → sections on the home page
-    - projects.html
+    - photography.html  # redirect stubs for old page URLs
     - cv.html
   render:
     - "*.qmd"
@@ -26,14 +28,14 @@ website:
   navbar:
     left: []
     right:
-      - href: index.qmd#research
+      - href: research.qmd
         text: Research
-      - href: index.qmd#projects
+      - href: projects.qmd
         text: Projects
       - href: index.qmd#experience
         text: Experience
-      - href: photography.qmd
-        text: Cool Places
+      - href: personal.qmd
+        text: Personal
       - icon: github
         href: https://github.com/jacksoncoldiron
         aria-label: GitHub

@@ -1,0 +1,232 @@
+---
+pagetitle: "Personal · Jackson Coldiron"
+description: "Places, nature photography, and backpacking trips."
+page-layout: full
+toc: false
+include-in-header:
+  text: |
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
+    <link rel="stylesheet" href="assets/photo-map.css">
+    <link rel="stylesheet" href="assets/personal.css">
+---
+
+<!--
+  PERSONAL: three tabs, each with its own link (personal.html#cool-places, #photography, #backpacking)
+    Cool Places         map of data/places.json
+    Nature Photography  camera roll of data/photography.json (photos-inbox/photography/ and photography/film/)
+    Backpacking         trips below, newest first; maps from scripts/make_trail_maps.py + data/trails/
+  Both JSON files come from scripts/build_photos.py.
+-->
+
+::: {.column-screen}
+```{=html}
+<div class="personal">
+<div class="ptabs" role="tablist" aria-label="Personal">
+  <button role="tab" id="tab-cool-places" aria-controls="panel-cool-places" aria-selected="true">Cool Places</button>
+  <button role="tab" id="tab-photography" aria-controls="panel-photography" aria-selected="false" tabindex="-1">Nature Photography</button>
+  <button role="tab" id="tab-backpacking" aria-controls="panel-backpacking" aria-selected="false" tabindex="-1">Backpacking</button>
+</div>
+
+<!-- COOL PLACES -->
+<div role="tabpanel" id="panel-cool-places" aria-labelledby="tab-cool-places">
+<section class="pm-wrap">
+  <div id="pm-map" aria-label="Map of photo locations"></div>
+
+  <div class="pm-panel">
+    <div class="eyebrow">Field notes</div>
+    <h1 class="pm-title">Cool Places</h1>
+    <p class="pm-intro">Landscapes, field sites, and places that shaped how I see land and water.
+      Click a circle to open the gallery.</p>
+    <div class="pm-legend">
+      <span><i class="field"></i>Fieldwork</span>
+      <span><i class="nature"></i>Nature</span>
+      <span><i class="travel"></i>Travel</span>
+    </div>
+    <ol class="pm-list" id="pm-list"></ol>
+    <p class="pm-sample" id="pm-sample" hidden><i class="bi bi-info-circle"></i> Sample images shown. Real photos coming soon.</p>
+  </div>
+</section>
+</div>
+
+<!-- NATURE PHOTOGRAPHY: filled in by assets/personal.js -->
+<div role="tabpanel" id="panel-photography" aria-labelledby="tab-photography" hidden>
+  <div class="roll" data-roll="nature"></div>
+  <h2 class="roll-head" id="film">Film</h2>
+  <div class="roll" data-roll="film"></div>
+</div>
+
+<!-- BACKPACKING -->
+<div role="tabpanel" id="panel-backpacking" aria-labelledby="tab-backpacking" hidden>
+<div class="wrap trips">
+  <p class="trips-intro">One of my favorite ways to spend my free time is to walk in nature. These are my favorite backpacking trips I have done.</p>
+  <article class="trip" id="caples-greenstone">
+    <a class="trip-map" href="media/trails/caples-greenstone.webp" target="_blank" rel="noopener"><img src="media/trails/caples-greenstone.webp" alt="Topographic map of the Caples–Greenstone Track route" loading="lazy" width="1200" height="900"></a>
+    <div class="trip-text">
+      <p class="trip-when">December 2026</p>
+      <h2 class="trip-title">Caples–Greenstone Track</h2>
+      <p class="trip-region">Ōtākou / Otago, Aotearoa New Zealand</p>
+      <dl class="trip-stats">
+        <div><dt>Time</dt><dd>4 days</dd></div>
+        <div><dt>Distance</dt><dd>61 km</dd></div>
+        <div><dt>Elevation gain</dt><dd>1,100 m</dd></div>
+      </dl>
+      <div class="tags"><span class="tag land">Red and mountain beech forest</span><span class="tag land">Tussock river flats</span><span class="tag land">Subalpine saddle</span><span class="tag land">Glacial valleys and lakes</span></div>
+      <ol class="trip-days">
+        <li>Greenstone road end up the Caples River through beech forest to Mid Caples Hut (9 km).</li>
+        <li>Up the Caples Valley, over McKellar Saddle (945 m), and down to McKellar Hut by the lake (22 km).</li>
+        <li>Down the wide, grassy flats of the Greenstone Valley to Greenstone Hut (18 km).</li>
+        <li>Through the Greenstone gorge and back to the road end (12 km).</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="trip" id="golden-trout">
+    <a class="trip-map" href="media/trails/golden-trout.webp" target="_blank" rel="noopener"><img src="media/trails/golden-trout.webp" alt="Topographic map of the Golden Trout Wilderness route" loading="lazy" width="1200" height="900"></a>
+    <div class="trip-text">
+      <p class="trip-when">September 2026</p>
+      <h2 class="trip-title">Golden Trout Wilderness</h2>
+      <p class="trip-region">Kern River, Southern Sierra Nevada, California</p>
+      <dl class="trip-stats">
+        <div><dt>Time</dt><dd>5 days · 4 nights</dd></div>
+        <div><dt>Distance</dt><dd>50 km</dd></div>
+        <div><dt>Elevation gain</dt><dd>1,050 m</dd></div>
+      </dl>
+      <div class="tags"><span class="tag land">Wild and Scenic river canyon</span><span class="tag land">Oak and chaparral slopes</span><span class="tag land">Jeffrey pine forest</span><span class="tag land">Hot springs and meadows</span></div>
+      <ol class="trip-days">
+        <li>Forks of the Kern trailhead down to the river and upstream to Kern Flat (13 km).</li>
+        <li>Along the Kern to Painters Camp, with plenty of stops to fly fish (6 km).</li>
+        <li>Day hike to Jordan Hot Springs and back for a second night at Painters Camp (12 km).</li>
+        <li>Back down the river to Kern Flat, fishing along the way (6 km).</li>
+        <li>Kern Flat back out to the Forks of the Kern trailhead (13 km).</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="trip" id="mini-jmt">
+    <a class="trip-map" href="media/trails/mini-jmt.webp" target="_blank" rel="noopener"><img src="media/trails/mini-jmt.webp" alt="Topographic map of the Mini John Muir Trail route" loading="lazy" width="1200" height="900"></a>
+    <div class="trip-text">
+      <p class="trip-when">June–July 2026</p>
+      <h2 class="trip-title">Mini John Muir Trail</h2>
+      <p class="trip-region">Yosemite, Ansel Adams &amp; John Muir Wilderness, California</p>
+      <dl class="trip-stats">
+        <div><dt>Time</dt><dd>8 days</dd></div>
+        <div><dt>Distance</dt><dd>146 km</dd></div>
+        <div><dt>Elevation gain</dt><dd>4,900 m</dd></div>
+      </dl>
+      <div class="tags"><span class="tag land">Alpine passes and granite basins</span><span class="tag land">Subalpine lakes</span><span class="tag land">Wildflower meadows</span><span class="tag land">Lodgepole pine and mountain hemlock forest</span></div>
+      <ol class="trip-days">
+        <li>Tuolumne Meadows up Lyell Canyon to the foot of Donohue Pass.</li>
+        <li>Over Donohue Pass and Island Pass to the lakes below Banner Peak.</li>
+        <li>Past Garnet and Shadow Lakes toward Devils Postpile.</li>
+        <li>Through Reds Meadow and up past the Red Cones.</li>
+        <li>High traverse past Duck Creek and Purple Lake.</li>
+        <li>Through Tully Hole, over Silver Pass, and down to Lake Thomas Edison.</li>
+        <li>Up the Bear Creek Trail, then off the JMT on the Lake Italy Trail to Lake Italy.</li>
+        <li>Over Italy Pass, through Granite Park, and out to the Pine Creek trailhead.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="trip" id="santa-cruz-island">
+    <a class="trip-map" href="media/trails/santa-cruz-island.webp" target="_blank" rel="noopener"><img src="media/trails/santa-cruz-island.webp" alt="Topographic map of the Santa Cruz Island route" loading="lazy" width="1200" height="900"></a>
+    <div class="trip-text">
+      <p class="trip-when">March 2026</p>
+      <h2 class="trip-title">Santa Cruz Island</h2>
+      <p class="trip-region">Channel Islands National Park, California</p>
+      <dl class="trip-stats">
+        <div><dt>Time</dt><dd>3 days</dd></div>
+        <div><dt>Distance</dt><dd>21 km</dd></div>
+        <div><dt>Elevation gain</dt><dd>820 m</dd></div>
+      </dl>
+      <div class="tags"><span class="tag land">Coastal sage scrub</span><span class="tag land">Island grassland and wildflowers</span><span class="tag land">Sea cliffs and kelp forest</span><span class="tag land">Island fox habitat</span></div>
+      <ol class="trip-days">
+        <li>Boat to Prisoners Harbor, then a steep climb and rolling ridges to Del Norte camp.</li>
+        <li>Over Montañon Ridge with ocean on both sides, a detour to Potato Harbor, and down to Scorpion Canyon.</li>
+        <li>Sunrise at Potato Harbor, Cavern Point, and beach time before the boat home from Scorpion Anchorage.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="trip" id="sequoia-alta-loop">
+    <a class="trip-map" href="media/trails/sequoia-alta-loop.webp" target="_blank" rel="noopener"><img src="media/trails/sequoia-alta-loop.webp" alt="Topographic map of the Sequoia Alta Loop route" loading="lazy" width="1200" height="900"></a>
+    <div class="trip-text">
+      <p class="trip-when">June 2025</p>
+      <h2 class="trip-title">Sequoia Alta Loop</h2>
+      <p class="trip-region">Sequoia National Park, California</p>
+      <dl class="trip-stats">
+        <div><dt>Time</dt><dd>3 days</dd></div>
+        <div><dt>Distance</dt><dd>41 km</dd></div>
+        <div><dt>Elevation gain</dt><dd>1,850 m</dd></div>
+      </dl>
+      <div class="tags"><span class="tag land">Giant sequoia groves</span><span class="tag land">Red fir forest</span><span class="tag land">Subalpine meadows</span><span class="tag land">Granite canyon walls</span></div>
+      <ol class="trip-days">
+        <li>Wolverton over Panther Gap and along the Alta Trail to camp above Alta Meadow (10 km).</li>
+        <li>Down past Mehrten Meadow to the High Sierra Trail and camp near Mehrten Creek (14 km).</li>
+        <li>High Sierra Trail to the Wolverton Cutoff, then through the Giant Forest and Congress Trail back to Wolverton (17 km).</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="trip" id="w-trek">
+    <a class="trip-map" href="media/trails/w-trek.webp" target="_blank" rel="noopener"><img src="media/trails/w-trek.webp" alt="Topographic map of the W Trek route" loading="lazy" width="1200" height="900"></a>
+    <div class="trip-text">
+      <p class="trip-when">November 2023</p>
+      <h2 class="trip-title">W Trek</h2>
+      <p class="trip-region">Torres del Paine, Patagonia, Chile</p>
+      <dl class="trip-stats">
+        <div><dt>Time</dt><dd>5 days</dd></div>
+        <div><dt>Distance</dt><dd>80 km</dd></div>
+        <div><dt>Elevation gain</dt><dd>2,700 m</dd></div>
+      </dl>
+      <div class="tags"><span class="tag land">Glaciers and icebergs</span><span class="tag land">Lenga beech forest</span><span class="tag land">Patagonian steppe</span><span class="tag land">Granite towers and turquoise lakes</span></div>
+      <ol class="trip-days">
+        <li>Paine Grande along Lago Grey to Grey Glacier.</li>
+        <li>Back along the lake to Paine Grande.</li>
+        <li>Up the Valle del Francés beneath hanging glaciers, then on to Los Cuernos.</li>
+        <li>Along Lago Nordenskjöld and up to Chileno.</li>
+        <li>Up to the base of the Torres, then down to Central.</li>
+      </ol>
+    </div>
+  </article>
+  <p class="credits">Distances and elevation gains are approximate. Trail data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>;
+  elevation from <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a>.</p>
+</div>
+</div>
+</div>
+
+<!-- Photo viewer for the camera roll -->
+<div class="pm-modal roll-view" id="roll-view" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+  <button class="pm-btn pm-close" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+  <button class="pm-btn pm-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+  <img alt="">
+  <button class="pm-btn pm-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+</div>
+
+<!-- Carousel modal -->
+<div class="pm-modal" id="pm-modal" role="dialog" aria-modal="true" aria-labelledby="pm-m-title" hidden>
+  <div class="pm-m-head">
+    <div>
+      <div class="pm-m-region" id="pm-m-region"></div>
+      <h2 class="pm-m-title" id="pm-m-title"></h2>
+    </div>
+    <button class="pm-btn pm-close" id="pm-close" aria-label="Close gallery"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="pm-stage">
+    <button class="pm-btn pm-prev" id="pm-prev" aria-label="Previous photo"><i class="bi bi-chevron-left"></i></button>
+    <div class="pm-figure">
+      <img id="pm-img" alt="">
+      <div class="pm-caption"><span id="pm-cap"></span><span class="pm-count" id="pm-count"></span></div>
+    </div>
+    <button class="pm-btn pm-next" id="pm-next" aria-label="Next photo"><i class="bi bi-chevron-right"></i></button>
+  </div>
+  <p class="pm-m-blurb" id="pm-m-blurb"></p>
+  <div class="pm-thumbs" id="pm-thumbs"></div>
+</div>
+
+<script src="assets/personal.js"></script>
+<script src="assets/photo-map.js"></script>
+```
+:::

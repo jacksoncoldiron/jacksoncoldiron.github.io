@@ -3,9 +3,8 @@
 .pm-wrap {
   grid-column: screen-start / screen-end;
   position: relative;
-  height: calc(100vh - 64px);
+  height: calc(100vh - 124px);   /* navbar + tab bar */
   min-height: 560px;
-  margin-top: -1rem;
 }
 #pm-map {
   position: absolute;
