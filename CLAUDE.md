@@ -59,7 +59,10 @@ The doc does **not** update the site automatically. The brand guide page (`brand
 
 ## Changelog: Dec 22, 2026: Research, Projects and Personal pages
 - **Experience has its own page** (`experience.html`) and stays on home too. `cv.html` redirects to it.
-- **Page banners** are a plain `--jc-haze` tint with ink text: no wave artwork (Jackson found it hard to read).
+- **Page banners** are a `--jc-haze` tint with ink text and faint waves on the right only, faded out before the title
+  (`.quarto-title-banner::after`). Never run waves behind the text: Jackson found that hard to read.
+- **Global Groundwater Recovery** (Jasechko Lab) added to Research (`#recovery`) and the home overview, no links by request.
+  Photo: Leaky Acres recharge basins, Fresno, from USGS/USDA NAIP aerial imagery (public domain).
 - **Research and Projects are separate pages again**; home keeps small photo-tile overviews that link to `research.html#id` / `projects.html#id`.
   This supersedes the one-page structure below. Home also lost the tagline, numbers band ("Research at scale") and Toolkit.
 - **Banner** fills exactly one screen, so the fade ends before About. The photo was re-cropped taller to show more flowers.

@@ -31,6 +31,21 @@ toc: false
     </details>
   </article>
 
+  <article class="tile" id="recovery">
+    <div class="tile-img"><img src="media/projects/recovery.webp" alt="Aerial view of green and gold groundwater recharge basins at Leaky Acres in Fresno, California" loading="lazy" width="900" height="900"></div>
+    <p class="tile-credit">Photo: Leaky Acres recharge basins, Fresno. USDA/USGS, public domain</p>
+    <h2 class="tile-title">Global Groundwater Recovery</h2>
+    <div class="tags"><span class="tag water">Groundwater</span><span class="tag water">Recharge</span><span class="tag">Case studies</span><span class="tag">Policy analysis</span></div>
+    <details class="tile-more">
+      <summary>Description</summary>
+      <p class="tile-meta">Sep 2026 – present<br>Staff Research Associate · Jasechko Lab, Bren School, UCSB · Advisor: Scott Jasechko</p>
+      <p>Extending a global database of places where groundwater levels have recovered (Jasechko et al., 2026) with 28
+    new case studies. For each one, I identify the interventions behind the recovery and the socioeconomic, political,
+    and climatic events that give context to its hydrograph, drawing on 200+ local hydrogeologic reports,
+    peer-reviewed papers, and agency documents.</p>
+    </details>
+  </article>
+
   <article class="tile" id="landscapes">
     <div class="tile-img"><img src="media/projects/sparcle.webp" alt="Sheep grazing beneath solar panels" loading="lazy" width="900" height="900"></div>
     <p class="tile-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sheep_living_under_La_Ola_Solar_Farm_on_Lanai_Hawaii.jpg" target="_blank" rel="noopener">Merrill Smith / U.S. Department of Energy</a>, public domain</p>
