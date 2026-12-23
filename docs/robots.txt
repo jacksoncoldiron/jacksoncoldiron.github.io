@@ -1,1 +1,1 @@
-Sitemap: https://jacksoncoldiron.github.io/sitemap.xml
+Sitemap: https://jacksoncoldiron.com/sitemap.xml

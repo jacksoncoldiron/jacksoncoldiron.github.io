@@ -1,7 +1,7 @@
 # CLAUDE.md: jacksoncoldiron.github.io
 
 Personal research website for **Jackson Coldiron**, environmental scientist (MESM '26, UCSB Bren).
-Live at <https://jacksoncoldiron.github.io>. The aim is a site that is modern, calm, and professional, with
+Live at <https://jacksoncoldiron.com> (custom domain, set by `CNAME`; keep it listed under `resources`). The aim is a site that is modern, calm, and professional, with
 soft pastel colors (ploen palette plus blue-green water tones) and a sense of moving water, shown
 as thin flowing contour lines. *The Carbon Wave* cover and the Dune covers are mood references only;
 **don't copy the cover's filled color bands** (Jackson's feedback, Oct 18).

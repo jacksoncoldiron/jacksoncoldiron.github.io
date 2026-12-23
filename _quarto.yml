@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: docs
   resources:
+    - CNAME  # custom domain for GitHub Pages
     - assets/
     - data/
     - media/photos/
@@ -20,7 +21,7 @@ project:
 website:
   title: "Jackson Coldiron"
   description: "Environmental scientist working on water, agriculture, and land systems with remote sensing and geospatial modeling."
-  site-url: https://jacksoncoldiron.github.io
+  site-url: https://jacksoncoldiron.com
   favicon: assets/favicon.svg
   open-graph: true
   page-navigation: false
