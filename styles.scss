@@ -557,6 +557,8 @@ body.has-photo-hero:not(.scrolled) #quarto-search .aa-DetachedSearchButton,
 body.has-photo-hero:not(.scrolled) #quarto-search svg { color: #fff !important; fill: currentColor; }
 body.has-photo-hero:not(.scrolled) .navbar .nav-link.active { box-shadow: none; }
 body.has-photo-hero:not(.scrolled) .navbar .navbar-toggler-icon { filter: invert(1) brightness(2); }
+/* Home: don't double the name while the big one is on screen (:has avoids a flash before the script runs) */
+body:has(.photo-hero):not(.name-passed) .navbar-brand .navbar-title { visibility: hidden; }
 @media (max-width: 600px) { .navbar-brand .navbar-title { font-size: 1.15rem; } }
 .navbar { transition: background-color .25s ease, border-color .25s ease; }
 html { scroll-padding-top: 80px; }

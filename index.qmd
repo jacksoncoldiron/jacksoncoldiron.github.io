@@ -19,7 +19,12 @@ include-after-body:
             hero.style.marginTop = (cur - (hero.getBoundingClientRect().top + window.scrollY)) + "px";
           }
         };
-        const onScroll = () => b.classList.toggle("scrolled", window.scrollY > 60);
+        const name = document.querySelector(".photo-hero-name");
+        const onScroll = () => {
+          b.classList.toggle("scrolled", window.scrollY > 60);
+          // show the navbar name only after the big banner name has scrolled out of view
+          if (name) b.classList.toggle("name-passed", name.getBoundingClientRect().bottom < (h ? h.offsetHeight : 64));
+        };
         setH(); onScroll();
         window.addEventListener("scroll", onScroll, { passive: true });
         window.addEventListener("resize", setH);
